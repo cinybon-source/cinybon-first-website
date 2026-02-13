@@ -1,0 +1,51 @@
+body {
+font-family: Snell Roundhand, cursive;
+line-height: 1.6;
+margin: 0;
+padding: 0;
+background-color: #bdb2ff;
+}
+header {
+background: #fb6f92;
+color: 	#8a508f;
+padding: 10px 0;
+text-align: center;
+}
+nav ul {
+list-style: none;
+padding: 0;
+}
+nav ul li {
+display: inline;
+margin: 0 15px;
+}
+nav ul li a {
+color: #a0c4ff;
+text-decoration: none;
+}
+section {
+margin: 20px;
+padding: 20px;
+background: #ffc6ff;
+border-radius: 5px;
+}
+h2 {
+color: #ac6f82;
+}
+a {
+color: #8a508f;
+}
+#Class ul {
+list-style-type: none;
+}
+button {
+background-color: #DB7093; /* PaleVioletRed /
+color: white; / Text color */
+padding: 15px 32px;
+text-align: center;
+text-decoration: none;
+display: inline-block;
+font-size: 16px;
+margin: 4px 2px;
+cursor: pointer;
+}
